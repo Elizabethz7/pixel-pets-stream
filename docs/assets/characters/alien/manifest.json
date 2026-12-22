@@ -1,0 +1,31 @@
+{
+  "id": "alien",
+  "name": "Alien",
+  "renderer": "png",
+  "facingDirection": "right",
+  "defaultSize": 64,
+  "defaultWalkSpeed": 60,
+  "animations": {
+    "idle": {
+      "fps": 3,
+      "frames": [
+        "idle/idle_01.png",
+        "idle/idle_02.png",
+        "idle/idle_03.png",
+        "idle/idle_04.png",
+        "idle/idle_05.png",
+        "idle/idle_06.png"
+      ]
+    },
+    "walk": {
+      "fps": 8,
+      "frames": [
+        "walk/walk_01.png",
+        "walk/walk_02.png",
+        "walk/walk_03.png",
+        "walk/walk_04.png",
+        "walk/walk_05.png"
+      ]
+    }
+  }
+}
