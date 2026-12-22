@@ -1,0 +1,133 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Interactive animated pixel pets for streaming environments.">
+
+    <title>Pixel Pets Stream</title>
+
+    <link rel="stylesheet" href="./css/styles.css">
+    <script defer src="./js/playground.js"></script>
+</head>
+
+<body>
+    <header class="site-header">
+        <nav class="navigation">
+            <a class="brand" href="./index.html">
+                Pixel Pets Stream
+            </a>
+
+            <a href="#playground">Playground</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="hero">
+            <h1>Little pets. Lively chats.</h1>
+
+            <p>
+                Customizable animated pixel pets designed
+                for Twitch and StreamElements.
+            </p>
+        </section>
+
+        <section id="playground" class="playground">
+            <div class="section-header">
+                <div>
+                    <h2>Animation Playground</h2>
+                    <p>Explore character animations in real time.</p>
+                </div>
+
+                <span class="format-label">PNG</span>
+            </div>
+
+            <!-- Interactive animation stage -->
+            <div id="stage" class="stage">
+                <div id="character" class="character" hidden>
+                    <img id="sprite"
+                         alt="Animated alien character"
+                         draggable="false">
+                </div>
+
+                <div class="ground"></div>
+            </div>
+
+            <!-- Playground configuration -->
+            <fieldset id="controls" class="controls" disabled>
+                <legend>Character settings</legend>
+
+                <div class="control">
+                    <label for="animation">Animation</label>
+
+                    <select id="animation">
+                        <option value="idle">Idle</option>
+                        <option value="walk" selected>Walk</option>
+                    </select>
+                </div>
+
+                <div class="control">
+                    <label for="speed">
+                        Movement speed
+                        <output id="speed-value">60 px/s</output>
+                    </label>
+
+                    <input id="speed"
+                           type="range"
+                           min="10"
+                           max="200"
+                           step="5"
+                           value="60">
+                </div>
+
+                <div class="control">
+                    <label for="size">
+                        Character size
+                        <output id="size-value">64 px</output>
+                    </label>
+
+                    <input id="size"
+                           type="range"
+                           min="32"
+                           max="128"
+                           step="8"
+                           value="64">
+                </div>
+
+                <div class="control">
+                    <button id="reset" type="button">
+                        Reset settings
+                    </button>
+                </div>
+            </fieldset>
+
+            <p id="status" role="status" class="status">
+                Loading character...
+            </p>
+        </section>
+
+        <section class="character-info">
+            <h2>Character</h2>
+
+            <h3>Alien</h3>
+            <p>
+                A tiny pixel-art companion featuring
+                idle and walking animations.
+            </p>
+
+            <ul>
+                <li>Renderer: PNG sprites</li>
+                <li>Idle animation: 6 frames</li>
+                <li>Walk animation: 5 frames</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        Pixel Pets Stream
+    </footer>
+</body>
+</html>
